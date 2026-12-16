@@ -1,5 +1,11 @@
 # Tactord SDK
 
+<p><img src="https://raw.githubusercontent.com/tactordagents/Tactord/main/public/tactord.svg" width="42" alt="Tactord mark"></p>
+
+[![CI](https://github.com/tactordagents/sdk/actions/workflows/test.yml/badge.svg?branch=main)](https://github.com/tactordagents/sdk/actions/workflows/test.yml)
+
+[Website](https://tactord.com) · [Ecosystem](https://github.com/tactordagents) · [Changelog](CHANGELOG.md)
+
 Developer interface for the [CRE core](https://github.com/tactordagents/core). ESM runtime with TypeScript declarations; no API key, wallet or remote server required.
 
 ```sh
