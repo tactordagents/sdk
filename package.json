@@ -1,0 +1,22 @@
+{
+  "name": "@tactordagents/sdk",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22"
+  },
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.js"
+    }
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "dependencies": {
+    "@tactordagents/core": "git+https://github.com/tactordagents/core.git#5cee538e9a4f95958491a257845c68d85c23da50"
+  }
+}
