@@ -28,3 +28,10 @@ Methods: validateIntent, checkCapacity, simulateAllocation, detectConflicts, pla
 [Website](https://tactord.com) · [X](https://x.com/TactordAgents)
 
 MIT.
+
+## Tactord token
+
+Ticker: **$TACTORD**  
+Token contract address (project-supplied): `0x1d0c2ed0b02d2e6660b3ca6dd5f983e98d2681f4`
+
+For project information, see the [official profile](https://github.com/tactordagents). The token address is not a deployment address for the CRE engine or reference contracts and is not required to run this repository.
